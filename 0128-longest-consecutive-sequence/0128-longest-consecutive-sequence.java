@@ -8,14 +8,17 @@ class Solution {
 
         int max_len = 0;
 
-        for(int n : set){
-            int curr_len = 0;
+        for(int num : set){
+            int curr_num = num;
 
-            if(!set.contains(n-1)){
-                while(set.contains(n)){
-                    n++;
+            if(set.contains(num-1) == false){
+                int curr_len = 0;
+
+                while(set.contains(num)){
+                    num++;
                     curr_len++;
                 }
+
 
                 if(curr_len > max_len){
                     max_len = curr_len;
