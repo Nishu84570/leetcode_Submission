@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Nishu84570/leetcode_Submission/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1470-shuffle-the-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Nishu84570/leetcode_Submission/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1833-maximum-ice-cream-bars](https://github.com/Nishu84570/leetcode_Submission/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1929-concatenation-of-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nishu84570/leetcode_Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Nishu84570/leetcode_Submission/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/Nishu84570/leetcode_Submission/tree/master/0135-candy) |
 | [0561-array-partition](https://github.com/Nishu84570/leetcode_Submission/tree/master/0561-array-partition) |
+| [1833-maximum-ice-cream-bars](https://github.com/Nishu84570/leetcode_Submission/tree/master/1833-maximum-ice-cream-bars) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Nishu84570/leetcode_Submission/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Sliding Window
 |  |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Nishu84570/leetcode_Submission/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1833-maximum-ice-cream-bars](https://github.com/Nishu84570/leetcode_Submission/tree/master/1833-maximum-ice-cream-bars) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Nishu84570/leetcode_Submission/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Counting Sort
 |  |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Nishu84570/leetcode_Submission/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1833-maximum-ice-cream-bars](https://github.com/Nishu84570/leetcode_Submission/tree/master/1833-maximum-ice-cream-bars) |
 ## Bit Manipulation
 |  |
 | ------- |
