@@ -17,15 +17,15 @@ class Solution {
         for(int i = 0; i<gas.length; i++){
             total_cost += gas[i] - cost[i];
 
-            if(gas[i] >= cost[i]){
-                if(st_index == -1){
-                    st_index = i;
-                }
-            }
-
             if(total_cost < 0){
                 st_index = -1;
                 total_cost = 0;
+            }
+
+            else if(gas[i] >= cost[i]){
+                if(st_index == -1){
+                    st_index = i;
+                }
             }
         }
 
