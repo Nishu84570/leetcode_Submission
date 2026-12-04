@@ -23,7 +23,7 @@ class Solution {
                 }
             }
 
-            else if(total_cost < 0){
+            if(total_cost < 0){
                 st_index = -1;
                 total_cost = 0;
             }
