@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Nishu84570/leetcode_Submission/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Nishu84570/leetcode_Submission/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Nishu84570/leetcode_Submission/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Nishu84570/leetcode_Submission/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Nishu84570/leetcode_Submission/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0063-unique-paths-ii) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Nishu84570/leetcode_Submission/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Nishu84570/leetcode_Submission/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/Nishu84570/leetcode_Submission/tree/master/0135-candy) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Nishu84570/leetcode_Submission/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Nishu84570/leetcode_Submission/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Nishu84570/leetcode_Submission/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Nishu84570/leetcode_Submission/tree/master/0062-unique-paths) |
