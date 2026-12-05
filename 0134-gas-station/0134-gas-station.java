@@ -22,10 +22,8 @@ class Solution {
                 total_cost = 0;
             }
 
-            else if(gas[i] >= cost[i]){
-                if(st_index == -1){
-                    st_index = i;
-                }
+            else if(st_index == -1){
+                st_index = i;
             }
         }
 
