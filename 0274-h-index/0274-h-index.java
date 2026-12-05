@@ -1,27 +1,28 @@
 class Solution {
     public int hIndex(int[] citations) {
-        Arrays.sort(citations);
+        int n = citations.length;
+        int[] arr = new int[n + 1];
 
-        int left = 0;
-        int right = citations.length-1;
+        for(int i = 0; i<citations.length; i++){
+            if(citations[i] >= n){
+                arr[n]++;
+            }
 
-        while(left < right){
-            int tem = citations[left];
-            citations[left] = citations[right];
-            citations[right] = tem;
-
-            left++;
-            right--;
+            else{
+                arr[citations[i]]++;
+            }
         }
 
         int count = 0;
 
-        for(int i = 0; i<citations.length; i++){
-            if(citations[i] >= i+1){
-                count++;
+        for(int i = n; i>=0; i--){
+            count += arr[i];
+
+            if(count >= i){
+                return i;
             }
         }
 
-        return count;
+        return 0;
     }
 }
