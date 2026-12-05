@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Nishu84570/leetcode_Submission/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Nishu84570/leetcode_Submission/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/Nishu84570/leetcode_Submission/tree/master/0383-ransom-note) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Nishu84570/leetcode_Submission/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Nishu84570/leetcode_Submission/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Nishu84570/leetcode_Submission/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Nishu84570/leetcode_Submission/tree/master/0274-h-index) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nishu84570/leetcode_Submission/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Nishu84570/leetcode_Submission/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Nishu84570/leetcode_Submission/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Nishu84570/leetcode_Submission/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Nishu84570/leetcode_Submission/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Nishu84570/leetcode_Submission/tree/master/0392-is-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nishu84570/leetcode_Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
