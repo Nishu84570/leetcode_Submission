@@ -11,20 +11,12 @@ class Solution {
             }
 
             else{
-                int ascii = (int)ch;
-                int top = (int)st.peek();
+                int diff = Math.abs(ch - st.peek());
 
-                if(ch == 'a' && st.peek() == 'z'){
+                if(diff == 1 || diff == 25){
                     st.pop();
                 }
 
-                else if(ch == 'z' && st.peek() == 'a'){
-                    st.pop();
-                }
-
-                else if(Math.abs(ascii - top) == 1){
-                    st.pop();
-                }
 
                 else{
                     st.push(ch);
