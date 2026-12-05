@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nishu84570/leetcode_Submission/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1929-concatenation-of-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nishu84570/leetcode_Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nishu84570/leetcode_Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Nishu84570/leetcode_Submission/tree/master/0234-palindrome-linked-list) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nishu84570/leetcode_Submission/tree/master/1441-build-an-array-with-stack-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nishu84570/leetcode_Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Nishu84570/leetcode_Submission/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Nishu84570/leetcode_Submission/tree/master/0392-is-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nishu84570/leetcode_Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Nishu84570/leetcode_Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nishu84570/leetcode_Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
