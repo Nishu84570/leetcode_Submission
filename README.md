@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Nishu84570/leetcode_Submission/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Nishu84570/leetcode_Submission/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/Nishu84570/leetcode_Submission/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Nishu84570/leetcode_Submission/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/Nishu84570/leetcode_Submission/tree/master/0274-h-index) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0561-array-partition](https://github.com/Nishu84570/leetcode_Submission/tree/master/0561-array-partition) |
 | [0645-set-mismatch](https://github.com/Nishu84570/leetcode_Submission/tree/master/0645-set-mismatch) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Nishu84570/leetcode_Submission/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/Nishu84570/leetcode_Submission/tree/master/0274-h-index) |
 | [0383-ransom-note](https://github.com/Nishu84570/leetcode_Submission/tree/master/0383-ransom-note) |
 | [0561-array-partition](https://github.com/Nishu84570/leetcode_Submission/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/Nishu84570/leetcode_Submission/tree/master/1051-height-checker) |
