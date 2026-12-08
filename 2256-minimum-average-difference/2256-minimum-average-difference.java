@@ -8,7 +8,7 @@ class Solution {
         }
 
         long min_diff = Integer.MAX_VALUE;
-        int min_index = n-1;
+        int min_index = 0;
         long left_sum = 0;
 
         for(int i = 0; i<nums.length; i++){
