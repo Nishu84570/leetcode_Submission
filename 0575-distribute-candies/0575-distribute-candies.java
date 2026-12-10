@@ -8,10 +8,6 @@ class Solution {
             set.add(candyType[i]);
         }
 
-        if(set.size() < maxi_num){
-            return set.size();
-        }
-
-        return maxi_num;
+        return Math.min(set.size() , maxi_num);
     }
 }
