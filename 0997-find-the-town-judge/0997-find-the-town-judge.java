@@ -1,17 +1,16 @@
 class Solution {
     public int findJudge(int n, int[][] trust) {
-        int[] trustscore = new int[n];
+        int[] trustScore = new int[n + 1];
 
-        for(int i = 0; i<trust.length; i++){
-            int trust_dec = trust[i][0] - 1;
-            int trust_inc = trust[i][1] - 1;
-            trustscore[trust_dec]--;
-            trustscore[trust_inc]++;
+        for (int[] edge : trust) {
+            trustScore[edge[0]]--;
+            trustScore[edge[1]]++;
         }
 
-        for(int i = 0; i<trustscore.length; i++){
-            if(trustscore[i] == n-1){
-                return i + 1;
+
+        for(int i = 1; i<=n; i++){
+            if(trustScore[i] == n-1){
+                return i;
             }
         }
 
