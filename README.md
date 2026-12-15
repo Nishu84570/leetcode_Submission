@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Nishu84570/leetcode_Submission/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/Nishu84570/leetcode_Submission/tree/master/0877-stone-game) |
+| [0997-find-the-town-judge](https://github.com/Nishu84570/leetcode_Submission/tree/master/0997-find-the-town-judge) |
 | [1051-height-checker](https://github.com/Nishu84570/leetcode_Submission/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1122-relative-sort-array) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Nishu84570/leetcode_Submission/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/Nishu84570/leetcode_Submission/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/Nishu84570/leetcode_Submission/tree/master/0645-set-mismatch) |
+| [0997-find-the-town-judge](https://github.com/Nishu84570/leetcode_Submission/tree/master/0997-find-the-town-judge) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1122-relative-sort-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -503,5 +505,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/Nishu84570/leetcode_Submission/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Nishu84570/leetcode_Submission/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
