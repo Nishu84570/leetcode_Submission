@@ -1,7 +1,7 @@
 class Solution {
     public int maxProfit(int k, int[] prices) {
 
-        if(k >= prices.length){
+        if(k >= prices.length / 2){
             int max_profit = 0;
             
             for(int i = 1; i<prices.length; i++){
