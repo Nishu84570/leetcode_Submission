@@ -1,6 +1,18 @@
 class Solution {
     public int maxProfit(int k, int[] prices) {
 
+        if(k >= prices.length){
+            int max_profit = 0;
+            
+            for(int i = 1; i<prices.length; i++){
+                if(prices[i] > prices[i-1]){
+                    max_profit += prices[i] - prices[i-1];
+                }
+            }
+
+            return max_profit;
+        }
+
         int[] buy = new int[k+1];
         int[] sell = new int[k+1];
 
