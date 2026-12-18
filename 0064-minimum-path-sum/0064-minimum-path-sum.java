@@ -13,7 +13,7 @@ class Solution {
         for(int i = 1; i<m; i++){
             for(int j = 0; j<n; j++){
                 if(j > 0){
-                    arr[j] = Math.min(arr[j-1] , arr[j]) + grid[i][j];
+                    arr[j] = grid[i][j] + Math.min(arr[j-1] , arr[j]);
                 }
 
                 else{
