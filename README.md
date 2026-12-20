@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/Nishu84570/leetcode_Submission/tree/master/1833-maximum-ice-cream-bars) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/Nishu84570/leetcode_Submission/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1929-concatenation-of-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/1929-concatenation-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nishu84570/leetcode_Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Nishu84570/leetcode_Submission/tree/master/2256-minimum-average-difference) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nishu84570/leetcode_Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Nishu84570/leetcode_Submission/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nishu84570/leetcode_Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Nishu84570/leetcode_Submission/tree/master/0234-palindrome-linked-list) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nishu84570/leetcode_Submission/tree/master/1441-build-an-array-with-stack-operations) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nishu84570/leetcode_Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nishu84570/leetcode_Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Nishu84570/leetcode_Submission/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nishu84570/leetcode_Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Brainteaser
 |  |
 | ------- |
