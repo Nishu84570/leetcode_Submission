@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/Nishu84570/leetcode_Submission/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Nishu84570/leetcode_Submission/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Nishu84570/leetcode_Submission/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/Nishu84570/leetcode_Submission/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nishu84570/leetcode_Submission/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Nishu84570/leetcode_Submission/tree/master/0523-continuous-subarray-sum) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Nishu84570/leetcode_Submission/tree/master/0287-find-the-duplicate-number) |
+| [0367-valid-perfect-square](https://github.com/Nishu84570/leetcode_Submission/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Nishu84570/leetcode_Submission/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Nishu84570/leetcode_Submission/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
