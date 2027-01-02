@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/Nishu84570/leetcode_Submission/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Nishu84570/leetcode_Submission/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/Nishu84570/leetcode_Submission/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Nishu84570/leetcode_Submission/tree/master/0575-distribute-candies) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/Nishu84570/leetcode_Submission/tree/master/0454-4sum-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Nishu84570/leetcode_Submission/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/Nishu84570/leetcode_Submission/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/Nishu84570/leetcode_Submission/tree/master/0645-set-mismatch) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Nishu84570/leetcode_Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Nishu84570/leetcode_Submission/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/Nishu84570/leetcode_Submission/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/Nishu84570/leetcode_Submission/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Nishu84570/leetcode_Submission/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/Nishu84570/leetcode_Submission/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
